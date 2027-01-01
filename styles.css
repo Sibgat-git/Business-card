@@ -4,16 +4,17 @@
 
 .card{
 
-    border: 1px blue ;
+    border-radius: 10px;
     padding: 20px;
     display: flex;
     justify-content:space-between;
-    width: 500px;
-    margin-left: auto;
-    margin-right: auto;
-    color: #2b2839;
-    background-color: #ddebf8;
-    border-bottom: 4px solid #d8cefe;
+    width: 420px;
+    margin: 40px auto;
+    color: #ffff;
+    background-color: #d92323;
+    border-bottom: 4px solid #732424;
+    text-shadow: 2px 2.5px 0px #0d0d0d;
+    font-weight: 800;
 
 
 }
@@ -30,3 +31,12 @@
 
 /* if u add a property to a parent class all its children classes will inherit it, there are some 41 according t
 to stack overflow properties that obey inheritance. */
+
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+/* fonts are usually in the body tag */
+
+ /* margin short hand margin: top right bottom left , like a clock hand moving clockwise 
+ another short hand is margin: y x where y gives top and bottom and x gives left and right*/
