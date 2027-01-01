@@ -25,16 +25,31 @@
 
 .center{
     text-align: center;
+    
 }
 
 /* this is a utility class that can be applied to anything */
 
 /* if u add a property to a parent class all its children classes will inherit it, there are some 41 according t
 to stack overflow properties that obey inheritance. */
-
+@font-face {
+    font-family: p5;
+    src: url("p5_font.ttf");
+}
 body{
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: p5;
 
+}
+
+h2,p,h4{
+    background-color: black;
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+
+}
+
+.adjust{
+    margin-top: 6px;
 }
 /* fonts are usually in the body tag */
 
